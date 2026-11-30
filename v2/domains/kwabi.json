@@ -1,1 +1,1 @@
-{"domain":"kwabi.is-a.dev","subdomain":"kwabi","owner":{"username":"ShadowRaider12"},"records":{"CNAME":"shadowraider12.github.io"}}
+{"domain":"kwabi.is-a.dev","subdomain":"kwabi","owner":{"username":"zeriabit"},"records":{"CNAME":"zeriabit.github.io","MX":["kwabi.improvmx.com","kwabi2.improvmx.com"],"TXT":["v=spf1 include:spf.improvmx.com ~all"]},"proxied":true}
