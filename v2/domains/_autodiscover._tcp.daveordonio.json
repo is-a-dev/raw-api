@@ -1,0 +1,1 @@
+{"domain":"_autodiscover._tcp.daveordonio.is-a.dev","subdomain":"_autodiscover._tcp.daveordonio","owner":{"username":"DaveOrdonio-0405"},"records":{"SRV":[{"priority":0,"weight":0,"port":443,"target":"mail.hanapjob.com"}]}}
