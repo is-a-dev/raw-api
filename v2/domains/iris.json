@@ -1,1 +1,1 @@
-{"domain":"iris.is-a.dev","subdomain":"iris","owner":{"username":"iriss-dev"},"records":{"A":["181.163.166.166"]}}
+{"domain":"iris.is-a.dev","subdomain":"iris","owner":{"username":"iriss-dev"},"records":{"CNAME":"irissdev.duckdns.org"}}
