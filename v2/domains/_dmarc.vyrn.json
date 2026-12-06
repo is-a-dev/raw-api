@@ -1,0 +1,1 @@
+{"domain":"_dmarc.vyrn.is-a.dev","subdomain":"_dmarc.vyrn","owner":{"username":"vyrn-dev"},"records":{"TXT":"v=DMARC1; p=none; rua=mailto:shihab@vyrn.is-a.dev"}}
