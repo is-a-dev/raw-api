@@ -1,0 +1,1 @@
+{"domain":"fahrilight.is-a.dev","subdomain":"fahrilight","owner":{"username":"fahriftrhmn14"},"records":{"CNAME":"fahrilight.pages.dev","MX":["mx1.improvmx.com","mx2.improvmx.com"],"TXT":"v=spf1 include:spf.improvmx.com ~all"},"proxied":true}
