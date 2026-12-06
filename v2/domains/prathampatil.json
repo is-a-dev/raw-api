@@ -1,0 +1,1 @@
+{"domain":"prathampatil.is-a.dev","subdomain":"prathampatil","owner":{"username":"prathamesh-patil-5090"},"records":{"A":["75.2.60.5"],"MX":[{"target":"mx.zoho.in","priority":10},{"target":"mx2.zoho.in","priority":20},{"target":"mx3.zoho.in","priority":50}],"TXT":["zoho-verification=zb84360773.zmverify.zoho.in","v=spf1 include:zoho.in ~all"]}}

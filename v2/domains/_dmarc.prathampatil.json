@@ -1,0 +1,1 @@
+{"domain":"_dmarc.prathampatil.is-a.dev","subdomain":"_dmarc.prathampatil","owner":{"username":"prathamesh-patil-5090"},"records":{"TXT":["v=DMARC1; p=none; rua=mailto:prathamesh@prathampatil.is-a.dev"]}}
