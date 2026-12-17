@@ -1,0 +1,1 @@
+{"domain":"mail.xyrus.is-a.dev","subdomain":"mail.xyrus","owner":{"username":"Xyrusaur"},"records":{"A":["137.23.24.5"],"MX":[{"target":"mail.xyrus.is-a.dev","priority":10}]}}
