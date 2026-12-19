@@ -1,1 +1,1 @@
-{"domain":"adarshsingh.is-a.dev","subdomain":"adarshsingh","owner":{"username":"adarsh0044321"},"records":{"CNAME":"adarshkumarsinghjai.netlify.app"}}
+{"domain":"adarshsingh.is-a.dev","subdomain":"adarshsingh","owner":{"username":"adarsh0044321"},"records":{"A":["75.2.60.5"],"MX":[{"target":"mx.zoho.in","priority":10},{"target":"mx2.zoho.in","priority":20},{"target":"mx3.zoho.in","priority":50}],"TXT":["zoho-verification=zb57076719.zmverify.zoho.in","v=spf1 include:zoho.in ~all"]}}
