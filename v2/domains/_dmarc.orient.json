@@ -1,0 +1,1 @@
+{"domain":"_dmarc.orient.is-a.dev","subdomain":"_dmarc.orient","owner":{"username":"ItIsI-Orient"},"records":{"TXT":"v=DMARC1; p=none; rua=mailto:dmarc@orient.is-a.dev"}}
