@@ -1,0 +1,1 @@
+{"domain":"_dmarc.maximusmaxxxdev.is-a.dev","subdomain":"_dmarc.maximusmaxxxdev","owner":{"username":"MaximusMaxxx"},"records":{"TXT":["v=DMARC1; p=quarantine; sp=none; adkim=r; aspf=r;"]}}
