@@ -1,0 +1,1 @@
+{"domain":"_xmpp-client._tcp.smilos.is-a.dev","subdomain":"_xmpp-client._tcp.smilos","owner":{"username":"smilos71"},"records":{"SRV":[{"priority":10,"weight":0,"port":5222,"target":"tigase.me"}]}}
