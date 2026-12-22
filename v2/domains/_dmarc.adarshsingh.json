@@ -1,0 +1,1 @@
+{"domain":"_dmarc.adarshsingh.is-a.dev","subdomain":"_dmarc.adarshsingh","owner":{"username":"adarsh0044321"},"records":{"TXT":["v=DMARC1; p=none;"]}}
