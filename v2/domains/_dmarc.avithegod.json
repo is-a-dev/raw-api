@@ -1,0 +1,1 @@
+{"domain":"_dmarc.avithegod.is-a.dev","subdomain":"_dmarc.avithegod","owner":{"username":"Avithegod2010"},"records":{"TXT":"v=DMARC1; p=none; rua=mailto:dmarc@team-brain.com; fo=1"}}
