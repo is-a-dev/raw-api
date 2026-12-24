@@ -1,1 +1,1 @@
-{"domain":"cmolina.is-a.dev","subdomain":"cmolina","owner":{"username":"cmolina"},"records":{"CNAME":"cmolina-dev.pages.dev"},"proxied":true}
+{"domain":"cmolina.is-a.dev","subdomain":"cmolina","owner":{"username":"cmolina"},"records":{"URL":"https://cmolina.dev"},"redirect_config":{"redirect_paths":true}}
