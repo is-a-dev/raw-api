@@ -1,1 +1,1 @@
-{"domain":"_vercel.anujlakhekar.is-a.dev","subdomain":"_vercel.anujlakhekar","owner":{"username":"anujlakhekar"},"records":{"TXT":"vc-domain-verify=anujlakhekar.is-a.dev,ecf1a37472213f2fe7d5"}}
+{"domain":"_vercel.anujlakhekar.is-a.dev","subdomain":"_vercel.anujlakhekar","owner":{"username":"anujlakhekar"},"records":{"TXT":["vc-domain-verify=anujlakhekar.is-a.dev,ecf1a37472213f2fe7d5","vc-domain-verify=shapes.anujlakhekar.is-a.dev,4b2c1d729a0cb386b118"]}}
