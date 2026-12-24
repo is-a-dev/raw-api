@@ -1,0 +1,1 @@
+{"domain":"_dmarc.imanmaulana.is-a.dev","subdomain":"_dmarc.imanmaulana","owner":{"username":"IAN4JPG"},"records":{"TXT":["v=DMARC1; p=none; rua=mailto:halo@imanmaulana.is-a.dev; adkim=r; aspf=r; pct=100"]}}
