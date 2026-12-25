@@ -1,1 +1,1 @@
-{"domain":"_vercel.homizz.is-a.dev","subdomain":"_vercel.homizz","owner":{"username":"homizzexe"},"records":{"TXT":"vc-domain-verify=homizz.is-a.dev,bac9f3c0f64793f4683c"}}
+{"domain":"_vercel.homizz.is-a.dev","subdomain":"_vercel.homizz","owner":{"username":"homizzexe"},"records":{"TXT":["vc-domain-verify=homizz.is-a.dev,bac9f3c0f64793f4683c","vc-domain-verify=homizz.is-a.dev,8ee1c11c1de98128e0b8"]}}
