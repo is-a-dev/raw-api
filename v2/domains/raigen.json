@@ -1,1 +1,1 @@
-{"domain":"raigen.is-a.dev","subdomain":"raigen","owner":{"username":"raigenlabs"},"records":{"CNAME":"raigenlabs.vercel.app"}}
+{"domain":"raigen.is-a.dev","subdomain":"raigen","owner":{"username":"raigenlabs"},"records":{"A":["216.198.79.1"]}}
