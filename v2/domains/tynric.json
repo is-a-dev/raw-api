@@ -1,1 +1,1 @@
-{"domain":"tynric.is-a.dev","subdomain":"tynric","owner":{"username":"Tynric"},"records":{"CNAME":"tynric.amplify.app"}}
+{"domain":"tynric.is-a.dev","subdomain":"tynric","owner":{"username":"Tynric"},"records":{"A":["3.173.12.49"]}}
