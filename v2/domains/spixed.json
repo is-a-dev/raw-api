@@ -1,1 +1,1 @@
-{"domain":"spixed.is-a.dev","subdomain":"spixed","owner":{"username":"Spixed"},"records":{"CNAME":"spixed.github.io"}}
+{"domain":"spixed.is-a.dev","subdomain":"spixed","owner":{"username":"Spixed"},"records":{"URL":"https://blog.spixed.icu"},"redirect_config":{"redirect_paths":true}}
