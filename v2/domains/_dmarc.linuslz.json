@@ -1,0 +1,1 @@
+{"domain":"_dmarc.linuslz.is-a.dev","subdomain":"_dmarc.linuslz","owner":{"username":"linuslz","discord":"linxs010"},"records":{"TXT":["v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s"]}}
