@@ -1,0 +1,1 @@
+{"domain":"_dmarc.kartikpareek.is-a.dev","subdomain":"_dmarc.kartikpareek","owner":{"username":"kartikkparik"},"records":{"TXT":"v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"}}

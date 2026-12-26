@@ -1,1 +1,1 @@
-{"domain":"zieptung.is-a.dev","subdomain":"zieptung","owner":{"username":"zieptung"},"records":{"A":["75.2.60.5"]}}
+{"domain":"zieptung.is-a.dev","subdomain":"zieptung","owner":{"username":"zieptung"},"records":{"CNAME":"zieptung.github.io"}}
