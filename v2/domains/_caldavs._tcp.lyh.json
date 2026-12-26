@@ -1,0 +1,1 @@
+{"domain":"_caldavs._tcp.lyh.is-a.dev","subdomain":"_caldavs._tcp.lyh","owner":{"username":"minhhi3n"},"records":{"SRV":[{"priority":0,"weight":1,"port":443,"target":"mail.lyh.is-a.dev"}]}}

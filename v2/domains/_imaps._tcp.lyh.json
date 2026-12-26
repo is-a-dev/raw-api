@@ -1,0 +1,1 @@
+{"domain":"_imaps._tcp.lyh.is-a.dev","subdomain":"_imaps._tcp.lyh","owner":{"username":"minhhi3n"},"records":{"SRV":[{"priority":0,"weight":1,"port":993,"target":"mail.lyh.is-a.dev"}]}}
