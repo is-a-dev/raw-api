@@ -1,0 +1,1 @@
+{"domain":"_dmarc.101agilabs.is-a.dev","subdomain":"_dmarc.101agilabs","owner":{"username":"101AGILabs"},"records":{"TXT":["v=DMARC1; p=none; rua=mailto:dmarc@101agilabs.is-a.dev"]}}
