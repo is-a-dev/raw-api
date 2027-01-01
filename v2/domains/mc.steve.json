@@ -1,0 +1,1 @@
+{"domain":"mc.steve.is-a.dev","subdomain":"mc.steve","owner":{"username":"steve-the-great","discord":"shadowplayzdev"},"records":{"SRV":[{"priority":10,"weight":5,"port":32769,"target":"steveisadev-internal.falix.dev"}]}}
