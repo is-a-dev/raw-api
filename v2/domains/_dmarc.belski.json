@@ -1,0 +1,1 @@
+{"domain":"_dmarc.belski.is-a.dev","subdomain":"_dmarc.belski","owner":{"username":"Belstest"},"records":{"TXT":"v=DMARC1; p=none; pct=100; rua=mailto:dmarc@omnisend.com; ruf=mailto:dmarc@omnisend.com; fo=1"}}

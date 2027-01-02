@@ -1,1 +1,1 @@
-{"domain":"belski.is-a.dev","subdomain":"belski","owner":{"username":"Belstest"},"records":{"CNAME":"belstest.github.io"},"proxied":true}
+{"domain":"belski.is-a.dev","subdomain":"belski","owner":{"username":"Belstest"},"records":{"CNAME":"belstest.github.io","TXT":["v=spf1 include:mailgun.org ~all"]},"proxied":true}
